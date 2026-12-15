@@ -49,3 +49,16 @@ related_tests: ["go test -race ./...", "make vulncheck", ".github/workflows/ci.y
 author: "ProxyWatch maintainers"
 timestamp: "2026-11-26T00:15:00Z"
 ```
+
+```yaml
+id: CU-PUBLIC-005
+type: fix
+version: "1.0.3"
+title: "Security release 1.0.3: Go 1.27.5 and golang.org/x/net 0.64.0"
+description: "Builds with Go 1.27.5 (go directive 1.27.5; Dockerfile golang:1.27.5-trixie pinned by digest, replacing 1.27.4) and golang.org/x/net 0.64.0. Fixes GO-2026-7052 (standard library CPU denial of service, fixed in go1.27.5) and GO-2026-7051 (golang.org/x/net, fixed in 0.64.0; reachable through extract.go html.Parse), both reported by govulncheck on main. Updates actions/setup-go to 7.1.0 in CI."
+impact: medium
+affected_modules: ["go.mod", "go.sum", "Dockerfile", ".github/workflows/ci.yml"]
+related_tests: ["go test -race ./...", "make vulncheck", "TestHTMLOnlyPublicBodyLinks", ".github/workflows/ci.yml"]
+author: "ProxyWatch maintainers"
+timestamp: "2026-12-14T12:00:00Z"
+```

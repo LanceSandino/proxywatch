@@ -1,11 +1,11 @@
 module proxywatch
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/mattn/go-sqlite3 v1.14.53
 	github.com/temoto/robotstxt v1.1.2
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.64.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
